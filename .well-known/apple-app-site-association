@@ -1,0 +1,21 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": [
+          "APPLE_TEAM_ID.com.talibilm.app"
+        ],
+        "components": [
+          { "/": "/lecture/*", "comment": "Lecture details" },
+          { "/": "/book/*", "comment": "Book details & quiz" },
+          { "/": "/read/*", "comment": "Book reader" },
+          { "/": "/sheikh/*", "comment": "Sheikh profile" },
+          { "/": "/mosque/*", "comment": "Mosque details" },
+          { "/": "/learning-paths", "comment": "Learning paths" },
+          { "/": "/feed", "comment": "Scholar feed" }
+        ]
+      }
+    ]
+  }
+}
